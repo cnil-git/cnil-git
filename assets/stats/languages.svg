@@ -9,32 +9,32 @@
 <text x="54.0" y="44.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#8CE99C" text-anchor="start">Languages</text>
 <text x="407.0" y="44.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">by commits</text>
 <clipPath id="bar"><rect x="30" y="76" width="375" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
-<rect x="30.00" y="76" width="84.92" height="12" fill="#8CE99C"/>
-<rect x="114.42" y="76" width="82.43" height="12" fill="#3FAE4F"/>
-<rect x="196.35" y="76" width="58.49" height="12" fill="#C97B3D"/>
-<rect x="254.34" y="76" width="53.32" height="12" fill="#E3C770"/>
-<rect x="307.16" y="76" width="49.95" height="12" fill="#589562"/>
-<rect x="356.61" y="76" width="22.81" height="12" fill="#B9A58A"/>
-<rect x="378.92" y="76" width="26.58" height="12" fill="#6b5a45"/>
+<rect x="30.00" y="76" width="84.71" height="12" fill="#8CE99C"/>
+<rect x="114.21" y="76" width="82.93" height="12" fill="#3FAE4F"/>
+<rect x="196.64" y="76" width="58.36" height="12" fill="#C97B3D"/>
+<rect x="254.50" y="76" width="53.19" height="12" fill="#E3C770"/>
+<rect x="307.19" y="76" width="49.83" height="12" fill="#589562"/>
+<rect x="356.52" y="76" width="22.76" height="12" fill="#B9A58A"/>
+<rect x="378.78" y="76" width="26.72" height="12" fill="#6b5a45"/>
 </g>
 <g transform="translate(35.0 123.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#8CE99C" opacity="1.00"/></g>
 <text x="48.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">Java</text>
 <text x="220.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">22.5%</text>
 <g transform="translate(240.0 123.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#3FAE4F" opacity="1.00"/></g>
 <text x="253.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">TypeScript</text>
-<text x="425.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">21.8%</text>
+<text x="425.0" y="128.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">22.0%</text>
 <g transform="translate(35.0 159.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#C97B3D" opacity="1.00"/></g>
 <text x="48.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">Python</text>
-<text x="220.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">15.5%</text>
+<text x="220.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">15.4%</text>
 <g transform="translate(240.0 159.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#E3C770" opacity="1.00"/></g>
 <text x="253.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">C</text>
-<text x="425.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">14.1%</text>
+<text x="425.0" y="164.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">14.0%</text>
 <g transform="translate(35.0 195.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#589562" opacity="1.00"/></g>
 <text x="48.0" y="200.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">PLpgSQL</text>
 <text x="220.0" y="200.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">13.2%</text>
 <g transform="translate(240.0 195.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#B9A58A" opacity="1.00"/></g>
 <text x="253.0" y="200.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">C#</text>
-<text x="425.0" y="200.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">6.0%</text>
+<text x="425.0" y="200.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">5.9%</text>
 <g transform="translate(35.0 231.0) rotate(35) scale(6.00)"><path d="M0,-1C0.62,-0.62 0.62,0.55 0,1C-0.62,0.55 -0.62,-0.62 0,-1Z" fill="#6b5a45" opacity="1.00"/></g>
 <text x="48.0" y="236.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#d8c7b0" text-anchor="start">Other</text>
 <text x="220.0" y="236.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">7.0%</text>
