@@ -10,10 +10,10 @@
 <text x="407.0" y="44.0" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#a8957d" text-anchor="end">by commits</text>
 <clipPath id="bar"><rect x="30" y="76" width="375" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
 <rect x="30.00" y="76" width="84.71" height="12" fill="#8CE99C"/>
-<rect x="114.21" y="76" width="82.93" height="12" fill="#3FAE4F"/>
-<rect x="196.64" y="76" width="58.36" height="12" fill="#C97B3D"/>
+<rect x="114.21" y="76" width="82.94" height="12" fill="#3FAE4F"/>
+<rect x="196.65" y="76" width="58.35" height="12" fill="#C97B3D"/>
 <rect x="254.50" y="76" width="53.19" height="12" fill="#E3C770"/>
-<rect x="307.19" y="76" width="49.83" height="12" fill="#589562"/>
+<rect x="307.19" y="76" width="49.84" height="12" fill="#589562"/>
 <rect x="356.52" y="76" width="22.76" height="12" fill="#B9A58A"/>
 <rect x="378.78" y="76" width="26.72" height="12" fill="#6b5a45"/>
 </g>
